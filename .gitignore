@@ -1,0 +1,76 @@
+# =========================
+# Entornos virtuales
+# =========================
+venv/
+.env/
+env/
+ENV/
+
+# =========================
+# Archivos compilados Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Distribución / empaquetado
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Configuración local
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Archivos de VS Code
+# =========================
+.vscode/
+
+# =========================
+# Archivos de PyCharm
+# =========================
+.idea/
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Archivos temporales
+# =========================
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# =========================
+# Caché de herramientas
+# =========================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================
+# Sistema Operativo
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Datos de Scraping / Controladores (Selenium)
+# =========================
+downloaded_files/
